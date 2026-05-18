@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportTech Pro</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav.top-nav {
+            background-color: #1e88e5;
+            color: white;
+            padding: 10px 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            width: 100%;
+        }
+
+        nav.top-nav ul {
+            list-style-type: none;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav.top-nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav.top-nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        header {
+            background-color: #1e88e5;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 200px 1fr 200px;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        aside {
+            background-color: #f1f1f1;
+            padding: 20px;
+        }
+
+        main {
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+
+        .product {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .product-item {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background: white;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .product-item img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .price {
+            color: #1e88e5;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #1e88e5;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #1e88e5;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="top-nav">
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="page4.html">О нас</a></li>
+        <li><a href="page2.html">Контакты</a></li>
+        <li><a href="page3.html">Каталог</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h1>SportTech Pro</h1>
+    <p>Современные спортивные программы и оборудование</p>
+</header>
+
+<div class="container">
+
+    <aside>
+        <h3>Популярные программы</h3>
+        <ul>
+            <li>Фитнес PRO</li>
+            <li>Workout Max</li>
+            <li>Cardio Life</li>
+        </ul>
+    </aside>
+
+    <main>
+        <h2>Новинки 2026</h2>
+
+        <div class="product">
+
+            <div class="product-item">
+                <img src="treadmill.jpg" alt="Беговая дорожка">
+                <h3>Беговая дорожка X200</h3>
+                <p class="price">59 999 руб.</p>
+                <button>Купить</button>
+            </div>
+
+            <div class="product-item">
+                <img src="bike.jpg" alt="Велотренажер">
+                <h3>Велотренажер FitBike</h3>
+                <p class="price">42 500 руб.</p>
+                <button>Купить</button>
+            </div>
+
+            <div class="product-item">
+                <img src="watch.jpg" alt="Спортивные часы">
+                <h3>Sport Watch Pro</h3>
+                <p class="price">19 990 руб.</p>
+                <button>Купить</button>
+            </div>
+
+        </div>
+    </main>
+
+    <aside>
+        <h3>Акции</h3>
+        <p>Скидка 15% на первую покупку!</p>
+    </aside>
+
+</div>
+
+<footer>
+    <p>© 2026 SportTech Pro</p>
+</footer>
+
+</body>
+</html>
